@@ -1,7 +1,7 @@
 #!/bin/bash
 # SESHAT fs-guardian.sh — Phase 1
 # Scans canonical directories. Alerts on anomalies.
-# Run via cron: */5 * * * * /home/e404/Cloud/GIT-REPOS/memory-scaffold/seshat-scaffold/src/fs-guardian.sh
+# Run via cron: */5 * * * * /home/e404/Cloud/006-GIT/01-SCAFFOLDS/memory-scaffold/seshat-scaffold/src/fs-guardian.sh
 # Or manually when needed.
 
 set -euo pipefail

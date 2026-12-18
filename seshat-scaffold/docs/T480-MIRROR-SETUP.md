@@ -39,10 +39,10 @@ ls -la ~/Cloud/GIT-REPOS/memory-scaffold/seshat-scaffold/
 crontab -e
 
 # Add this line:
-*/5 * * * * /home/e404/Cloud/GIT-REPOS/memory-scaffold/seshat-scaffold/src/fs-guardian.sh >/dev/null 2>&1
+*/5 * * * * /home/e404/Cloud/006-GIT/01-SCAFFOLDS/memory-scaffold/seshat-scaffold/src/fs-guardian.sh >/dev/null 2>&1
 
 # Add hourly sync:
-0 * * * * /home/e404/Cloud/GIT-REPOS/memory-scaffold/seshat-scaffold/src/pi-sync-to-hermes.sh >/dev/null 2>&1
+0 * * * * /home/e404/Cloud/006-GIT/01-SCAFFOLDS/memory-scaffold/seshat-scaffold/src/pi-sync-to-hermes.sh >/dev/null 2>&1
 ```
 
 ### 4. Verify Cron
